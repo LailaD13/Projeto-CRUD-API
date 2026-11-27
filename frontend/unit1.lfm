@@ -1,0 +1,82 @@
+object Form1: TForm1
+  Left = 1616
+  Height = 386
+  Top = 250
+  Width = 857
+  Caption = 'Form1'
+  ClientHeight = 386
+  ClientWidth = 857
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object PageControl1: TPageControl
+    Left = 16
+    Height = 336
+    Top = 40
+    Width = 816
+    ActivePage = TabSheet1
+    TabIndex = 0
+    TabOrder = 0
+    object TabSheet1: TTabSheet
+      Caption = 'TabSheet1'
+      ClientHeight = 308
+      ClientWidth = 808
+      object StringGrid1: TStringGrid
+        Left = 16
+        Height = 264
+        Top = 24
+        Width = 520
+        TabOrder = 0
+      end
+      object brnCadastrar: TButton
+        Left = 544
+        Height = 25
+        Top = 128
+        Width = 75
+        Caption = 'Cadastrar'
+        TabOrder = 1
+        OnClick = brnCadastrarClick
+      end
+      object btnExcluir: TButton
+        Left = 720
+        Height = 25
+        Top = 128
+        Width = 75
+        Caption = 'Excluir'
+        TabOrder = 2
+        OnClick = btnExcluirClick
+      end
+      object btnEditar: TButton
+        Left = 632
+        Height = 25
+        Top = 128
+        Width = 75
+        Caption = 'Editar'
+        TabOrder = 3
+        OnClick = btnEditarClick
+      end
+    end
+    object TabSheet2: TTabSheet
+      Caption = 'TabSheet2'
+      ClientHeight = 308
+      ClientWidth = 808
+      object btnSalvar: TButton
+        Left = 16
+        Height = 25
+        Top = 264
+        Width = 75
+        Caption = 'Salvar'
+        TabOrder = 0
+        OnClick = btnSalvarClick
+      end
+      object btnCancelar: TButton
+        Left = 712
+        Height = 25
+        Top = 264
+        Width = 75
+        Caption = 'Cancelar'
+        TabOrder = 1
+        OnClick = btnCancelarClick
+      end
+    end
+  end
+end

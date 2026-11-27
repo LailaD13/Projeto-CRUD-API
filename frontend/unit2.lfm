@@ -1,0 +1,174 @@
+inherited Form11: TForm11
+  Left = 0
+  Top = 0
+  Width = 873
+  ClientWidth = 873
+  OnCreate = FormCreate
+  inherited PageControl1: TPageControl
+    ActivePage = TabSheet2
+    TabIndex = 1
+    inherited TabSheet1: TTabSheet
+      inherited brnCadastrar: TButton
+        OnClick = brnCadastrarClick
+      end
+      inherited btnExcluir: TButton
+        OnClick = btnExcluirClick
+      end
+      inherited btnEditar: TButton
+        OnClick = btnEditarClick
+      end
+    end
+    inherited TabSheet2: TTabSheet
+      inherited btnSalvar: TButton
+        OnClick = btnSalvarClick
+      end
+      object Label1: TLabel[2]
+        Left = 24
+        Height = 15
+        Top = 32
+        Width = 14
+        Caption = 'ID:'
+      end
+      object Edit1: TEdit[3]
+        Left = 56
+        Height = 23
+        Top = 24
+        Width = 104
+        ReadOnly = True
+        TabOrder = 2
+      end
+      object Label2: TLabel[4]
+        Left = 24
+        Height = 15
+        Top = 85
+        Width = 36
+        Caption = 'Nome:'
+      end
+      object Edit2: TEdit[5]
+        Left = 80
+        Height = 23
+        Top = 80
+        Width = 160
+        TabOrder = 3
+      end
+      object Label3: TLabel[6]
+        Left = 24
+        Height = 15
+        Top = 128
+        Width = 56
+        Caption = 'CPF/CNPJ:'
+      end
+      object Edit3: TEdit[7]
+        Left = 88
+        Height = 23
+        Top = 120
+        Width = 152
+        TabOrder = 4
+      end
+      object Label4: TLabel[8]
+        Left = 24
+        Height = 15
+        Top = 168
+        Width = 37
+        Caption = 'E-mail:'
+      end
+      object Edit4: TEdit[9]
+        Left = 80
+        Height = 23
+        Top = 160
+        Width = 160
+        TabOrder = 5
+      end
+      object Label5: TLabel[10]
+        Left = 288
+        Height = 15
+        Top = 85
+        Width = 37
+        Caption = 'Cidade'
+      end
+      object Edit5: TEdit[11]
+        Left = 344
+        Height = 23
+        Top = 80
+        Width = 160
+        TabOrder = 6
+      end
+      object Label6: TLabel[12]
+        Left = 288
+        Height = 15
+        Top = 128
+        Width = 17
+        Caption = 'UF:'
+      end
+      object Edit6: TEdit[13]
+        Left = 344
+        Height = 23
+        Top = 120
+        Width = 96
+        TabOrder = 7
+      end
+      object Label7: TLabel[14]
+        Left = 544
+        Height = 15
+        Top = 85
+        Width = 78
+        Caption = 'Limite Crédito:'
+      end
+      object Edit7: TEdit[15]
+        Left = 640
+        Height = 23
+        Top = 77
+        Width = 136
+        TabOrder = 8
+      end
+      object Label8: TLabel[16]
+        Left = 584
+        Height = 15
+        Top = 32
+        Width = 77
+        Caption = 'Data Cadastro:'
+      end
+      object Edit8: TEdit[17]
+        Left = 680
+        Height = 23
+        Top = 24
+        Width = 96
+        TabOrder = 9
+      end
+      object Label9: TLabel[18]
+        Left = 544
+        Height = 15
+        Top = 128
+        Width = 26
+        Caption = 'Tipo:'
+      end
+      object ComboBox1: TComboBox[19]
+        Left = 640
+        Height = 23
+        Top = 120
+        Width = 100
+        ItemHeight = 15
+        Items.Strings = (
+          'PF'
+          'PJ'
+        )
+        TabOrder = 10
+        Text = 'ComboBox1'
+      end
+      object CheckBox1: TCheckBox[20]
+        Left = 640
+        Height = 17
+        Top = 168
+        Width = 18
+        TabOrder = 11
+      end
+      object Label10: TLabel[21]
+        Left = 544
+        Height = 15
+        Top = 168
+        Width = 31
+        Caption = 'Ativo:'
+      end
+    end
+  end
+end

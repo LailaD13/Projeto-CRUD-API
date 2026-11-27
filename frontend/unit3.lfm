@@ -1,0 +1,33 @@
+object Form2: TForm2
+  Left = 1616
+  Height = 298
+  Top = 250
+  Width = 370
+  Caption = 'Form2'
+  ClientHeight = 298
+  ClientWidth = 370
+  LCLVersion = '4.8.0.0'
+  object Label1: TLabel
+    Left = 56
+    Height = 45
+    Top = 48
+    Width = 248
+    Caption = 'WEB POSTO'
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -37
+    Font.Name = 'Verdana'
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object btnCliente: TButton
+    Left = 144
+    Height = 25
+    Top = 160
+    Width = 75
+    Caption = 'Cliente'
+    TabOrder = 0
+    OnClick = btnClienteClick
+  end
+end
